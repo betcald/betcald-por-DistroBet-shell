@@ -1,0 +1,8 @@
+[Desktop Entry]
+Name=DistroBet-shell
+Comment=Manage your Distrobox containers
+Exec=AppRun
+Icon=utilities-terminal
+Type=Application
+Categories=Utility;System;
+Terminal=false
